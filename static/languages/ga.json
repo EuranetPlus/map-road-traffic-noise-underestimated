@@ -1,10 +1,10 @@
 {
-  "title": "Cé chomh fada agus atá an torann ó thrácht bóthair san Eoraip faoi mheas?",
-  "subtitle": "Tá níos mó ná trian de dhaoine ar fud an AE nochta do níos mó torainn ná mar a cheapann siad. Tá sé seo fíor go háirithe sa tSlóvaic, áit a ndéanann 66% de dhaoine an torann a mheas faoina luach, agus san Iodáil ina diaidh sin le 56%.",
+  "title": "Cá háit san Eoraip is mó a dhéanann léarscáileanna oifigiúla torainn gannmheastachán ar chion an daonra atá faoi lé torann tráchta bóthair?",
+  "subtitle": "Sa tSlóvaic, meastar go bhfuil 66% den daonra faoi lé torann tráchta de 55 dB ar a laghad ó bhóithre nach gclúdaítear sa mhapáil oifigiúil torainn. San Iodáil, is é 56% an figiúr.",
   "textNoteDescription": "Nóta",
   "textNote": "Léiríonn na luachanna an sciar breise measta de dhaonra gach tíre a d'fhéadfadh a bheith nochta do thorann tráchta bóthair ach nach ngabhann tuairisciú oifigiúil faoin Treoir maidir le Torann Comhshaoil (END) leis go hiomlán. Tagraíonn siad do dhaoine a mbíonn tionchar ag torann ó bhóithre lasmuigh de raon feidhme caighdeánach tuairiscithe END orthu, amhail bóithre níos lú nó bóithre lasmuigh de mhórcheantair uirbeacha. Ciallaíonn luach níos airde go bhfuil an tearcmheastachán féideartha níos mó i gcomparáid le daonra na tíre, mar sin d'fhéadfadh fadhb nochta do thorann tráchta bóthair i bhfolach níos mó a bheith ag tíortha a thaispeántar i ndearg níos dorcha ná mar a thugann figiúirí oifigiúla leo féin le fios.",
   "textSourceDescription": "Foinse",
-  "textSource": "Gníomhaireacht Chomhshaoil na hEorpa (2026)",
+  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
   "linkDataAccessDescription": "Rochtain ar na sonraí",
   "legend1": "Níl aon sonraí ar fáil",
   "tooltipExtraInfoLabel": "Cliceáil anseo"

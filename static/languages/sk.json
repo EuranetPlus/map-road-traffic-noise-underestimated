@@ -1,10 +1,10 @@
 {
-  "title": "Do akej miery je hluk z cestnej dopravy v Európe podceňovaný?",
-  "subtitle": "Viac ako tretina ľudí v celej EÚ je vystavená väčšiemu hluku, než si myslia. Platí to najmä pre Slovensko, kde 66 % ľudí hluk podceňuje, nasleduje Taliansko s 56 %.",
+  "title": "Kde v Európe oficiálne hlukové mapy najviac podhodnocujú podiel obyvateľov vystavených hluku z cestnej dopravy?",
+  "subtitle": "Na Slovensku je podľa odhadu 66 % obyvateľov vystavených hluku najmenej 55 dB z premávky na cestách mimo rozsahu oficiálneho mapovania hluku. V Taliansku tento podiel predstavuje 56 %.",
   "textNoteDescription": "Poznámka",
   "textNote": "Hodnoty zobrazujú odhadovaný dodatočný podiel obyvateľstva každej krajiny, ktorý môže byť vystavený hluku z cestnej dopravy, ale nie je plne zachytený v oficiálnych správach podľa smernice o environmentálnom hluku (END). Vzťahujú sa na ľudí postihnutých hlukom z ciest mimo štandardného rozsahu hlásenia END, ako sú menšie cesty alebo cesty za hlavnými mestskými oblasťami. Vyššia hodnota znamená, že potenciálne podhodnotenie je väčšie vo vzťahu k populácii krajiny, takže krajiny zobrazené tmavšou červenou farbou môžu mať väčší skrytý problém s vystavením hluku z cestnej dopravy, ako naznačujú samotné oficiálne údaje.",
   "textSourceDescription": "Zdroj",
-  "textSource": "Európska environmentálna agentúra (2026)",
+  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
   "linkDataAccessDescription": "Prístup k údajom",
   "legend1": "Nie sú k dispozícii žiadne údaje",
   "tooltipExtraInfoLabel": "Kliknite sem"

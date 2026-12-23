@@ -1,10 +1,10 @@
 {
-  "title": "In che misura il rumore generato dal traffico stradale viene sottovalutato in Europa?",
-  "subtitle": "Oltre un terzo della popolazione dell'UE è esposta a livelli di rumore superiori a quanto creda. Ciò è particolarmente vero in Slovacchia, dove il 66% delle persone sottovaluta l'entità del rumore, seguita dall'Italia con il 56%.",
+  "title": "Dove in Europa le mappe acustiche ufficiali sottostimano di più la quota di popolazione esposta al rumore stradale?",
+  "subtitle": "In Slovacchia si stima che il 66% della popolazione sia esposto a un rumore di almeno 55 dB dovuto al traffico su strade escluse dalla mappatura acustica ufficiale. In Italia la quota è del 56%.",
   "textNoteDescription": "Nota",
   "textNote": "I valori indicano la quota aggiuntiva stimata della popolazione di ciascun paese potenzialmente esposta al rumore del traffico stradale, ma non pienamente rilevata dai dati ufficiali previsti dalla Direttiva sul rumore ambientale (END). Si riferiscono alle persone colpite dal rumore proveniente da strade al di fuori dell'ambito di applicazione standard della END, come ad esempio strade secondarie o strade al di fuori delle principali aree urbane. Un valore più elevato indica una maggiore potenziale sottostima in rapporto alla popolazione del paese; pertanto, i paesi evidenziati in rosso scuro potrebbero presentare un problema di esposizione al rumore del traffico stradale non rilevato più grave di quanto suggeriscano i soli dati ufficiali.\n\n",
   "textSourceDescription": "Fonte",
-  "textSource": "Agenzia europea dell'ambiente (2026)",
+  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
   "linkDataAccessDescription": "Accedere ai dati",
   "legend1": "Nessun dato disponibile",
   "tooltipExtraInfoLabel": "clicca qui"

@@ -1,10 +1,10 @@
 {
-  "title": "In welchem Ausmaß wird der Lärm durch Straßenverkehr in Europa unterschätzt?",
-  "subtitle": "Mehr als ein Drittel der Bevölkerung in der EU ist stärkerem Lärm ausgesetzt als angenommen. Dies trifft insbesondere auf die Slowakei zu, wo 66 % der Menschen den Lärmpegel unterschätzen, gefolgt von Italien mit 56 %.",
+  "title": "Wo in Europa erfassen die offiziellen Lärmkarten den größten Anteil der Bevölkerung mit Straßenverkehrslärm nicht?",
+  "subtitle": "In der Slowakei sind schätzungsweise 66 % der Bevölkerung Straßenverkehrslärm von mindestens 55 dB durch Straßen ausgesetzt, die außerhalb der offiziellen Lärmkartierung liegen. In Italien liegt der Anteil bei 56 %.",
   "textNoteDescription": "Notiz",
   "textNote": "Die Werte zeigen den geschätzten zusätzlichen Anteil der Bevölkerung jedes Landes, der möglicherweise Straßenverkehrslärm ausgesetzt ist, aber durch die offizielle Berichterstattung gemäß der Lärmschutzrichtlinie (END) nicht vollständig erfasst wird. Sie beziehen sich auf Personen, die von Lärm durch Straßen außerhalb des Standard-Berichterstattungsbereichs der END betroffen sind, wie z. B. kleinere Straßen oder Straßen außerhalb von Ballungsräumen. Ein höherer Wert bedeutet, dass die potenzielle Unterschätzung im Verhältnis zur Bevölkerung des Landes größer ist. Daher kann es sein, dass Länder, die dunkelrot dargestellt sind, ein größeres verstecktes Problem der Straßenverkehrslärmbelastung aufweisen, als die offiziellen Zahlen allein vermuten lassen.\n\n",
   "textSourceDescription": "Quelle",
-  "textSource": "Europäische Umweltagentur (2026)",
+  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
   "linkDataAccessDescription": "Greifen Sie auf die Daten zu.",
   "legend1": "Keine Daten verfügbar",
   "tooltipExtraInfoLabel": "klicken Sie hier"
