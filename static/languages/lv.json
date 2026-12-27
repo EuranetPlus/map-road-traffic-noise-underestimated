@@ -1,10 +1,10 @@
 {
-  "title": "Kur Eiropā oficiālajās trokšņa kartēs visvairāk novērtēts par zemu ceļu satiksmes troksnim pakļauto iedzīvotāju īpatsvars?",
-  "subtitle": "Tiek lēsts, ka Slovākijā 66 % iedzīvotāju ir pakļauti vismaz 55 dB troksnim no satiksmes uz ceļiem, kurus neaptver oficiālā trokšņa kartēšana. Itālijā šis īpatsvars ir 56 %.",
+  "title": "Kur ceļu satiksmes troksnis tiek visvairāk novērtēts par zemu?",
+  "subtitle": "Slovākijā tiek lēsts, ka 66 % iedzīvotāju ir pakļauti vismaz 55 dB ceļu satiksmes troksnim no ceļiem, kas nav iekļauti oficiālajās trokšņu kartēs. Itālijā šis skaitlis ir 56 %.",
   "textNoteDescription": "Piezīme",
   "textNote": "Vērtības parāda katras valsts iedzīvotāju aplēsto papildu daļu, kas var būt pakļauta ceļu satiksmes troksnim, bet nav pilnībā atspoguļota oficiālajos ziņojumos saskaņā ar Vides trokšņa direktīvu (END). Tās attiecas uz cilvēkiem, kurus ietekmē troksnis no ceļiem ārpus standarta END ziņošanas tvēruma, piemēram, mazākiem ceļiem vai ceļiem ārpus lielākajām pilsētu teritorijām. Augstāka vērtība nozīmē, ka potenciālais nepietiekamais novērtējums ir lielāks attiecībā pret valsts iedzīvotāju skaitu, tāpēc valstīs, kas atzīmētas tumšāk sarkanā krāsā, var būt lielāka slēptā ceļu satiksmes trokšņa iedarbības problēma, nekā liecina tikai oficiālie dati.",
   "textSourceDescription": "Avots",
-  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
+  "textSource": "Eiropas Vides aģentūra, Vides troksnis Eiropā 2025. gadā, 2. pielikums, A2.1. attēls, 138. lpp.",
   "linkDataAccessDescription": "Piekļūstiet datiem",
   "legend1": "Dati nav pieejami",
   "tooltipExtraInfoLabel": "Noklikšķiniet šeit"

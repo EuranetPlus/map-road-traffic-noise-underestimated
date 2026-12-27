@@ -1,10 +1,10 @@
 {
-  "title": "Waar in Europa onderschatten officiële geluidskaarten het aandeel inwoners dat wordt blootgesteld aan wegverkeerslawaai het meest?",
-  "subtitle": "In Slowakije wordt naar schatting 66% van de bevolking blootgesteld aan minstens 55 dB verkeersgeluid van wegen die buiten de officiële geluidskartering vallen. In Italië is dat 56%.",
+  "title": "Waar wordt verkeerslawaai het meest onderschat?",
+  "subtitle": "In Slowakije wordt geschat dat 66% van de bevolking wordt blootgesteld aan verkeerslawaai van minstens 55 dB afkomstig van wegen die niet op de officiële geluidskaarten staan. In Italië is dit percentage 56%.",
   "textNoteDescription": "Opmerking",
   "textNote": "De waarden geven het geschatte extra aandeel van de bevolking van elk land weer dat mogelijk wordt blootgesteld aan verkeerslawaai, maar dat niet volledig wordt geregistreerd in de officiële rapportage onder de Milieulawaairichtlijn (END). Het gaat hierbij om mensen die hinder ondervinden van lawaai van wegen buiten het standaard rapportagegebied van de END, zoals kleinere wegen of wegen buiten grote stedelijke gebieden. Een hogere waarde betekent dat de potentiële onderschatting groter is in verhouding tot de bevolking van het land. Landen die in donkerrood zijn weergegeven, hebben mogelijk dus een groter verborgen probleem met blootstelling aan verkeerslawaai dan de officiële cijfers alleen doen vermoeden.\n\n",
   "textSourceDescription": "Bron",
-  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
+  "textSource": "Europees Milieuagentschap, Milieugeluid in Europa 2025, Bijlage 2, Figuur A2.1, p. 138.",
   "linkDataAccessDescription": "Toegang tot de gegevens",
   "legend1": "Geen gegevens beschikbaar",
   "tooltipExtraInfoLabel": "Klik hier"

@@ -1,10 +1,10 @@
 {
-  "title": "Où en Europe les cartes officielles du bruit sous-estiment-elles le plus la part de la population exposée au bruit routier ?",
-  "subtitle": "En Slovaquie, on estime que 66 % de la population est exposée à un bruit routier d’au moins 55 dB provenant de routes hors du périmètre de la cartographie officielle. En Italie, cette proportion atteint 56 %.",
+  "title": "Où le bruit de la circulation routière est-il le plus sous-estimé ?",
+  "subtitle": "En Slovaquie, on estime que 66 % de la population est exposée à un bruit routier d'au moins 55 dB provenant de routes non répertoriées sur les cartes de bruit officielles. En Italie, ce chiffre est également de 56 %.",
   "textNoteDescription": "Note",
   "textNote": "Ces valeurs indiquent la part supplémentaire estimée de la population de chaque pays susceptible d'être exposée au bruit routier, mais non entièrement prise en compte par les rapports officiels de la Directive Bruit dans l'environnement (DBE). Elles concernent les personnes affectées par le bruit des routes situées en dehors du champ d'application standard de la DBE, comme les routes secondaires ou celles situées hors des grandes agglomérations. Plus la valeur est élevée, plus la sous-estimation potentielle est importante par rapport à la population du pays. Ainsi, les pays représentés en rouge foncé peuvent présenter un problème d'exposition au bruit routier plus important que ne le laissent supposer les chiffres officiels.",
   "textSourceDescription": "Source",
-  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
+  "textSource": "Agence européenne pour l'environnement, Bruit environnemental en Europe 2025, Annexe 2, Figure A2.1, p. 138.",
   "linkDataAccessDescription": "Accéder aux données",
   "legend1": "Aucune donnée disponible",
   "tooltipExtraInfoLabel": "Cliquez ici"

@@ -1,10 +1,10 @@
 {
-  "title": "Var i Europa underskattar de officiella bullerkartorna mest andelen invånare som utsätts för vägtrafikbuller?",
-  "subtitle": "I Slovakien utsätts uppskattningsvis 66 % av befolkningen för trafikbuller på minst 55 dB från vägar som ligger utanför den officiella bullerkartläggningen. I Italien är andelen 56 %.",
+  "title": "Var är vägtrafikbuller mest underskattat?",
+  "subtitle": "I Slovakien uppskattas det att 66 % av befolkningen utsätts för vägtrafikbuller på minst 55 dB från vägar som inte finns med i officiella bullerkartor. I Italien är denna siffra 56 %.",
   "textNoteDescription": "Notera",
-  "textNote": "Värdena visar den uppskattade ytterligare andelen av varje lands befolkning som kan utsättas för vägtrafikbuller, men fångas inte helt upp av officiell rapportering enligt direktivet om miljöbuller. De avser personer som påverkas av buller från vägar utanför standardrapporteringen för direktivet om miljöbuller, såsom mindre vägar eller vägar utanför större stadsområden. Ett högre värde innebär att den potentiella underskattningen är större i förhållande till landets befolkning, så länder som visas i mörkare rött kan ha ett större problem med dold exponering för vägtrafikbuller än vad officiella siffror ensamma antyder.",
+  "textNote": "Värdena visar den uppskattade ytterligare andelen av varje lands befolkning som kan utsättas för vägtrafikbuller, men som inte helt återspeglas i den officiella rapporteringen enligt direktivet om miljöbuller. De avser personer som påverkas av buller från vägar utanför det vanliga direktivet om miljöbuller, såsom mindre vägar eller vägar utanför större stadsområden. Ett högre värde innebär att den potentiella underskattningen är större i förhållande till landets befolkning, så länder som visas i mörkare rött kan ha ett större problem med dold exponering för vägtrafikbuller än vad enbart officiella siffror antyder.",
   "textSourceDescription": "Källa",
-  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
+  "textSource": "Europeiska miljöbyrån, Miljöbuller i Europa 2025, bilaga 2, figur A2.1, s. 138.",
   "linkDataAccessDescription": "Åtkomst till data",
   "legend1": "Inga data tillgängliga",
   "tooltipExtraInfoLabel": "Klicka här"

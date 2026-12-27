@@ -1,10 +1,10 @@
 {
-  "title": "¿Dónde subestiman más los mapas oficiales de ruido la proporción de población expuesta al ruido del tráfico en Europa?",
-  "subtitle": "En Eslovaquia, se estima que el 66 % de la población está expuesta a un ruido de al menos 55 dB causado por el tráfico en vías que quedan fuera de la cartografía oficial del ruido. En Italia, la proporción es del 56 %.",
+  "title": "¿Dónde se subestima más el ruido del tráfico rodado?",
+  "subtitle": "En Eslovaquia, se estima que el 66 % de la población está expuesta a un ruido de tráfico rodado de al menos 55 dB procedente de carreteras no incluidas en los mapas de ruido oficiales. En Italia, esta cifra es del 56 %.",
   "textNoteDescription": "Nota",
   "textNote": "Los valores muestran la proporción adicional estimada de la población de cada país que podría estar expuesta al ruido del tráfico rodado, pero que no se refleja completamente en los informes oficiales de la Directiva sobre Ruido Ambiental (DNA). Se refieren a las personas afectadas por el ruido procedente de carreteras que quedan fuera del ámbito de aplicación de los informes estándar de la DANA, como carreteras secundarias o carreteras situadas fuera de las principales zonas urbanas. Un valor más alto indica una mayor subestimación potencial en relación con la población del país; por lo tanto, los países representados en rojo oscuro podrían tener un problema de exposición al ruido del tráfico rodado oculto mayor de lo que sugieren las cifras oficiales.",
   "textSourceDescription": "Fuente",
-  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
+  "textSource": "Agencia Europea de Medio Ambiente, Ruido ambiental en Europa 2025, Anexo 2, Figura A2.1, pág. 138.",
   "linkDataAccessDescription": "Acceder a los datos",
   "legend1": "No hay datos disponibles",
   "tooltipExtraInfoLabel": "haga clic aquí"

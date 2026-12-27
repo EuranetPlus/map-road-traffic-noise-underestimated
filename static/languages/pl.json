@@ -1,10 +1,10 @@
 {
-  "title": "Gdzie w Europie oficjalne mapy hałasu najbardziej zaniżają odsetek ludności narażonej na hałas drogowy?",
-  "subtitle": "Szacuje się, że na Słowacji 66% ludności jest narażone na hałas o poziomie co najmniej 55 dB pochodzący z dróg nieobjętych oficjalnym mapowaniem hałasu. We Włoszech odsetek ten wynosi 56%.",
+  "title": "Gdzie hałas drogowy jest najbardziej niedoceniany?",
+  "subtitle": "Szacuje się, że na Słowacji 66% populacji jest narażone na hałas drogowy o natężeniu co najmniej 55 dB, pochodzący z dróg nieujętych na oficjalnych mapach hałasu. We Włoszech odsetek ten wynosi 56%.",
   "textNoteDescription": "Notatka",
   "textNote": "Wartości pokazują szacunkowy dodatkowy odsetek populacji każdego kraju, który może być narażony na hałas drogowy, ale nie jest w pełni uwzględniany w oficjalnych raportach zgodnie z Dyrektywą w sprawie hałasu w środowisku (END). Odnoszą się one do osób narażonych na hałas z dróg spoza standardowego zakresu raportowania END, takich jak mniejsze drogi lub drogi poza głównymi obszarami miejskimi. Wyższa wartość oznacza, że potencjalne niedoszacowanie jest większe w stosunku do liczby ludności kraju, więc kraje oznaczone ciemniejszym kolorem czerwonym mogą mieć większy problem ukrytego narażenia na hałas drogowy, niż sugerują same oficjalne dane.",
   "textSourceDescription": "Źródło",
-  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
+  "textSource": "Europejska Agencja Środowiska, Hałas w środowisku w Europie 2025, załącznik 2, rysunek A2.1, s. 138.",
   "linkDataAccessDescription": "Dostęp do danych",
   "legend1": "Brak dostępnych danych",
   "tooltipExtraInfoLabel": "Kliknij tutaj"

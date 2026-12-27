@@ -1,10 +1,10 @@
 {
-  "title": "Onde na Europa é que os mapas oficiais de ruído mais subestimam a proporção da população exposta ao ruído rodoviário?",
-  "subtitle": "Na Eslováquia, estima-se que 66% da população esteja exposta a pelo menos 55 dB de ruído do tráfego em estradas fora do âmbito da cartografia oficial do ruído. Em Itália, a proporção é de 56%.",
+  "title": "Onde o ruído do tráfego rodoviário é mais subestimado?",
+  "subtitle": "Na Eslováquia, estima-se que 66% da população esteja exposta a ruídos de tráfego rodoviário de pelo menos 55 dB provenientes de estradas não incluídas nos mapas oficiais de ruído. Na Itália, esse número é de 56%.",
   "textNoteDescription": "Observação",
   "textNote": "Os valores mostram a parcela adicional estimada da população de cada país que pode estar exposta ao ruído do tráfego rodoviário, mas que não é totalmente capturada pelos relatórios oficiais da Diretiva sobre Ruído Ambiental (END). Eles se referem a pessoas afetadas pelo ruído de estradas fora do escopo padrão dos relatórios da END, como estradas menores ou estradas além das principais áreas urbanas. Um valor mais alto significa que a subestimação potencial é maior em relação à população do país, portanto, os países mostrados em vermelho mais escuro podem ter um problema oculto de exposição ao ruído do tráfego rodoviário maior do que os números oficiais sozinhos sugerem.\n",
   "textSourceDescription": "Fonte",
-  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
+  "textSource": "Agência Europeia do Ambiente, Ruído ambiental na Europa 2025, Anexo 2, Figura A2.1, p. 138.",
   "linkDataAccessDescription": "Acesse os dados",
   "legend1": "Não há dados disponíveis.",
   "tooltipExtraInfoLabel": "Clique aqui"

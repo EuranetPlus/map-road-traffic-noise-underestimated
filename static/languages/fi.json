@@ -1,10 +1,10 @@
 {
-  "title": "Missä päin Eurooppaa viralliset melukartat aliarvioivat eniten tieliikennemelulle altistuvan väestön osuutta?",
-  "subtitle": "Slovakiassa arviolta 66 % väestöstä altistuu vähintään 55 dB:n liikennemelulle teillä, jotka jäävät virallisen melukartoituksen ulkopuolelle. Italiassa osuus on 56 %.",
+  "title": "Missä tieliikenteen melua aliarvioidaan eniten?",
+  "subtitle": "Slovakiassa arviolta 66 prosenttia väestöstä altistuu vähintään 55 dB:n tieliikenteen melulle teiltä, joita ei ole sisällytetty virallisiin melukarttoihin. Italiassa tämä luku on 56 prosenttia.",
   "textNoteDescription": "Huomautus",
   "textNote": "Arvot osoittavat kunkin maan väestön arvioidun lisäosuuden, joka saattaa altistua tieliikenteen melulle, mutta jota ei täysin oteta huomioon ympäristömeludirektiivin (END) mukaisessa virallisessa raportoinnissa. Ne viittaavat ihmisiin, joihin vaikuttaa melu END:n normaalin raportoinnin ulkopuolisilta teiltä, kuten pienemmiltä teiltä tai suurten kaupunkialueiden ulkopuolella olevilta teiltä. Korkeampi arvo tarkoittaa, että mahdollinen aliarviointi on suurempi suhteessa maan väestöön, joten tummemmalla punaisella merkityillä mailla voi olla suurempi piilevän tieliikenteen melualtistusongelma kuin pelkät viralliset luvut viittaavat.",
   "textSourceDescription": "Lähde",
-  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
+  "textSource": "Euroopan ympäristökeskus, Ympäristömelu Euroopassa 2025, liite 2, kuva A2.1, s. 138.",
   "linkDataAccessDescription": "Käytä tietoja",
   "legend1": "Ei tietoja saatavilla",
   "tooltipExtraInfoLabel": "Klikkaa tästä"

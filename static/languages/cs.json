@@ -1,10 +1,10 @@
 {
-  "title": "Kde v Evropě oficiální hlukové mapy nejvíce podhodnocují podíl obyvatel vystavených hluku ze silniční dopravy?",
-  "subtitle": "Na Slovensku je podle odhadu 66 % obyvatel vystaveno hluku nejméně 55 dB z provozu na silnicích mimo rozsah oficiálního hlukového mapování. V Itálii činí tento podíl 56 %.",
+  "title": "Kde je hluk ze silniční dopravy nejvíce podceňován?",
+  "subtitle": "Na Slovensku se odhaduje, že 66 % populace je vystaveno hluku ze silniční dopravy o síle nejméně 55 dB z komunikací, které nejsou zahrnuty v oficiálních hlukových mapách. V Itálii je to 56 %.",
   "textNoteDescription": "Poznámka",
   "textNote": "Hodnoty ukazují odhadovaný dodatečný podíl populace každé země, která může být vystavena hluku ze silniční dopravy, ale není plně zachycena oficiálními zprávami podle směrnice o hluku ve venkovním prostředí (END). Vztahují se na osoby postižené hlukem z komunikací mimo standardní rozsah hlášení END, jako jsou menší silnice nebo silnice za velkými městskými oblastmi. Vyšší hodnota znamená, že potenciální podhodnocení je větší ve vztahu k populaci země, takže země zobrazené tmavší červenou barvou mohou mít větší skrytý problém s expozicí hluku ze silniční dopravy, než naznačují samotné oficiální údaje.",
   "textSourceDescription": "Zdroj",
-  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
+  "textSource": "Evropská agentura pro životní prostředí, Hluk v životním prostředí v Evropě 2025, příloha 2, obrázek A2.1, s. 138.",
   "linkDataAccessDescription": "Přístup k datům",
   "legend1": "Nejsou k dispozici žádná data",
   "tooltipExtraInfoLabel": "Klikněte zde"

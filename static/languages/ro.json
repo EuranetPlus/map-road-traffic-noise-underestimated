@@ -1,10 +1,10 @@
 {
-  "title": "Unde în Europa subestimează cel mai mult hărțile oficiale de zgomot ponderea populației expuse la zgomotul traficului rutier?",
-  "subtitle": "În Slovacia, se estimează că 66% din populație este expusă unui zgomot de cel puțin 55 dB produs de traficul de pe drumurile neincluse în cartografierea oficială a zgomotului. În Italia, ponderea este de 56%.",
+  "title": "Unde este cel mai subestimat zgomotul traficului rutier?",
+  "subtitle": "În Slovacia, se estimează că 66% din populație este expusă la zgomot rutier de cel puțin 55 dB provenit de pe drumuri care nu sunt incluse în hărțile oficiale de zgomot. În Italia, această cifră este de 56%.",
   "textNoteDescription": "Nota",
   "textNote": "Valorile arată ponderea suplimentară estimată a populației fiecărei țări care poate fi expusă zgomotului traficului rutier, dar nu este pe deplin surprinsă de raportarea oficială în temeiul Directivei privind zgomotul ambiental (END). Acestea se referă la persoanele afectate de zgomotul provenit de pe drumurile din afara domeniului de aplicare standard de raportare END, cum ar fi drumurile mai mici sau drumurile din afara zonelor urbane majore. O valoare mai mare înseamnă că potențiala subestimare este mai mare în raport cu populația țării, astfel încât țările afișate cu roșu mai închis pot avea o problemă ascunsă de expunere la zgomotul traficului rutier mai mare decât sugerează cifrele oficiale.",
   "textSourceDescription": "Sursă",
-  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
+  "textSource": "Agenția Europeană de Mediu, Zgomotul ambiental în Europa 2025, Anexa 2, Figura A2.1, p. 138.",
   "linkDataAccessDescription": "Accesați datele",
   "legend1": "Nu sunt disponibile date",
   "tooltipExtraInfoLabel": "Click aici"

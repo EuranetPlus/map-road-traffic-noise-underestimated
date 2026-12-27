@@ -1,10 +1,10 @@
 {
-  "title": "Kus Euroopas alahindavad ametlikud mürakaardid kõige enam maanteeliikluse müraga kokku puutuva elanikkonna osakaalu?",
-  "subtitle": "Slovakkias puutub hinnanguliselt 66% elanikest kokku vähemalt 55 dB liiklusmüraga teedelt, mis jäävad ametliku mürakaardistuse ulatusest välja. Itaalias on see osakaal 56%.",
+  "title": "Kus liiklusmüra kõige enam alahinnatakse?",
+  "subtitle": "Slovakkias puutub hinnanguliselt 66% elanikkonnast kokku vähemalt 55 dB liiklusmüraga, mis tuleb teedelt, mis ei ole ametlikes mürakaartides. Itaalias on see näitaja 56%.",
   "textNoteDescription": "Märkus",
   "textNote": "Väärtused näitavad iga riigi elanikkonna hinnangulist täiendavat osakaalu, kes võib kokku puutuda liiklusmüraga, kuid mida keskkonnamüra direktiivi (END) alusel esitatud ametlik aruandlus täielikult ei kajasta. Need viitavad inimestele, keda mõjutab müra, mis pärineb väljaspool END standardset aruandlust asuvatelt teedelt, näiteks väiksematelt teedelt või teedelt väljaspool suuri linnapiirkondi. Suurem väärtus tähendab, et potentsiaalne alahindamine on riigi elanikkonnaga võrreldes suurem, seega võib tumedama punasega tähistatud riikidel olla suurem varjatud liiklusmüraga kokkupuute probleem, kui ametlikud arvud üksi näitavad.",
   "textSourceDescription": "Allikas",
-  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
+  "textSource": "Euroopa Keskkonnaagentuur, Keskkonnamüra Euroopas 2025. aastal, 2. lisa, joonis A2.1, lk 138.",
   "linkDataAccessDescription": "Juurdepääs andmetele",
   "legend1": "Andmed pole saadaval",
   "tooltipExtraInfoLabel": "Kliki siia"

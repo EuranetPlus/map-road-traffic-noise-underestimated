@@ -1,10 +1,10 @@
 {
-  "title": "Gdje u Europi službene karte buke najviše podcjenjuju udio stanovništva izloženog buci cestovnog prometa?",
-  "subtitle": "Procjenjuje se da je u Slovačkoj 66 % stanovništva izloženo buci od najmanje 55 dB od prometa na cestama izvan obuhvata službenog kartiranja buke. U Italiji taj udio iznosi 56 %.",
+  "title": "Gdje se buka cestovnog prometa najviše podcjenjuje?",
+  "subtitle": "U Slovačkoj se procjenjuje da je 66 % stanovništva izloženo buci cestovnog prometa od najmanje 55 dB s cesta koje nisu uključene u službene karte buke. U Italiji ta brojka iznosi 56 %.",
   "textNoteDescription": "Bilješka",
   "textNote": "Vrijednosti pokazuju procijenjeni dodatni udio stanovništva svake zemlje koji može biti izložen buci cestovnog prometa, ali nije u potpunosti obuhvaćen službenim izvješćima prema Direktivi o buci u okolišu (END). Odnose se na ljude pogođene bukom s cesta izvan standardnog opsega izvješćivanja END-a, kao što su manje ceste ili ceste izvan većih urbanih područja. Viša vrijednost znači da je potencijalno podcjenjivanje veće u odnosu na broj stanovnika zemlje, pa zemlje prikazane tamnijom crvenom bojom mogu imati veći skriveni problem izloženosti buci cestovnog prometa nego što to sugeriraju sami službeni podaci.\n",
   "textSourceDescription": "Izvor",
-  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
+  "textSource": "Europska agencija za okoliš, Buka u okolišu u Europi 2025., Prilog 2, slika A2.1, str. 138.",
   "linkDataAccessDescription": "Pristup podacima",
   "legend1": "Nema dostupnih podataka",
   "tooltipExtraInfoLabel": "Kliknite ovdje"

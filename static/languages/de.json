@@ -1,10 +1,10 @@
 {
-  "title": "Wo in Europa erfassen die offiziellen Lärmkarten den größten Anteil der Bevölkerung mit Straßenverkehrslärm nicht?",
-  "subtitle": "In der Slowakei sind schätzungsweise 66 % der Bevölkerung Straßenverkehrslärm von mindestens 55 dB durch Straßen ausgesetzt, die außerhalb der offiziellen Lärmkartierung liegen. In Italien liegt der Anteil bei 56 %.",
+  "title": "Wo wird der Straßenverkehrslärm am meisten unterschätzt?",
+  "subtitle": "In der Slowakei sind schätzungsweise 66 % der Bevölkerung einem Straßenverkehrslärm von mindestens 55 dB ausgesetzt, der von Straßen ausgeht, die nicht in den offiziellen Lärmkarten erfasst sind. In Italien liegt dieser Wert bei 56 %.",
   "textNoteDescription": "Notiz",
   "textNote": "Die Werte zeigen den geschätzten zusätzlichen Anteil der Bevölkerung jedes Landes, der möglicherweise Straßenverkehrslärm ausgesetzt ist, aber durch die offizielle Berichterstattung gemäß der Lärmschutzrichtlinie (END) nicht vollständig erfasst wird. Sie beziehen sich auf Personen, die von Lärm durch Straßen außerhalb des Standard-Berichterstattungsbereichs der END betroffen sind, wie z. B. kleinere Straßen oder Straßen außerhalb von Ballungsräumen. Ein höherer Wert bedeutet, dass die potenzielle Unterschätzung im Verhältnis zur Bevölkerung des Landes größer ist. Daher kann es sein, dass Länder, die dunkelrot dargestellt sind, ein größeres verstecktes Problem der Straßenverkehrslärmbelastung aufweisen, als die offiziellen Zahlen allein vermuten lassen.\n\n",
   "textSourceDescription": "Quelle",
-  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
+  "textSource": "Europäische Umweltagentur, Umweltlärm in Europa 2025, Anhang 2, Abbildung A2.1, S. 138.",
   "linkDataAccessDescription": "Greifen Sie auf die Daten zu.",
   "legend1": "Keine Daten verfügbar",
   "tooltipExtraInfoLabel": "klicken Sie hier"

@@ -1,10 +1,10 @@
 {
-  "title": "Kje v Evropi uradni zemljevidi hrupa najbolj podcenjujejo delež prebivalstva, izpostavljenega hrupu cestnega prometa?",
-  "subtitle": "Na Slovaškem je po ocenah 66 % prebivalstva izpostavljenega hrupu najmanj 55 dB zaradi prometa na cestah zunaj obsega uradnega kartiranja hrupa. V Italiji ta delež znaša 56 %.",
+  "title": "Kje je hrup cestnega prometa najbolj podcenjen?",
+  "subtitle": "Na Slovaškem je ocenjeno, da je 66 % prebivalstva izpostavljenega hrupu cestnega prometa z glasnostjo najmanj 55 dB s cest, ki niso vključene v uradne karte hrupa. V Italiji je ta številka 56 %.",
   "textNoteDescription": "Opomba",
   "textNote": "Vrednosti prikazujejo ocenjeni dodatni delež prebivalstva posamezne države, ki je lahko izpostavljen hrupu cestnega prometa, vendar ga uradno poročanje v skladu z Direktivo o okoljskem hrupu (END) ne zajema v celoti. Nanašajo se na ljudi, ki jih prizadene hrup s cest zunaj standardnega obsega poročanja END, kot so manjše ceste ali ceste zunaj večjih urbanih območij. Višja vrednost pomeni, da je morebitna podcenitev večja glede na prebivalstvo države, zato imajo države, prikazane s temnejšo rdečo barvo, lahko večji skriti problem izpostavljenosti hrupu cestnega prometa, kot kažejo sami uradni podatki.",
   "textSourceDescription": "Vir",
-  "textSource": "European Environment Agency, Environmental noise in Europe 2025, Annex 2, Figure A2.1, p. 138.",
+  "textSource": "Evropska agencija za okolje, Okoljski hrup v Evropi 2025, Priloga 2, slika A2.1, str. 138.",
   "linkDataAccessDescription": "Dostop do podatkov",
   "legend1": "Ni na voljo podatkov",
   "tooltipExtraInfoLabel": "Kliknite tukaj"
